@@ -166,3 +166,16 @@ Para executar com relatório de cobertura:
 ```bash
 ./mvnw test jacoco:report
 ```
+
+## Padrão de documentação e configuração
+
+Este repositório existe para praticar cadastro, autenticação e gerenciamento de usuários. O README acima apresenta o escopo, a arquitetura e as tecnologias específicas do projeto; esta seção padroniza o ponto de entrada para quem deseja reproduzi-lo localmente.
+
+### Clonar e configurar
+
+~~~powershell
+git clone https://github.com/Ivictors/Users-App.git
+cd Users-App
+~~~
+
+Consulte os pré-requisitos e comandos de execução descritos neste README antes de iniciar. Use variáveis de ambiente, arquivos locais ignorados pelo Git e serviços de desenvolvimento para credenciais; não substitua placeholders por segredos no README e não versione chaves, tokens ou senhas.
